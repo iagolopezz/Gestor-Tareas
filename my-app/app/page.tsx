@@ -9,7 +9,7 @@ export default function App() {
   const [nuevaTarea, setNuevaTarea] = useState("");
 
   // Función para añadir una tarea
-  const agregarTarea = (e) => {
+  const agregarTarea = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!nuevaTarea.trim()) return;
 
